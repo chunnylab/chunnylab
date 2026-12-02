@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="chunnylab System Topology">
+  <defs>
+    <pattern id="sgrid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#132033" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .hdr { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #8b9eb5; letter-spacing: 1.4px; }
+    .node-id { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+    .node-title { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 15px; font-weight: 800; fill: #e6edf3; }
+    .item-name { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #e6edf3; }
+    .item-desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #8b9eb5; }
+    .tag { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 10px; fill: #5a6f88; }
+    .bus-flow { stroke-dasharray: 8 10; animation: flow 1.8s linear infinite; }
+    @keyframes flow {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="264" rx="14" fill="#060a10" stroke="#1e2d44" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="264" rx="14" fill="url(#sgrid-dark)" opacity="0.5"/>
+
+  <!-- Top Bus Bar -->
+  <text x="30" y="30" class="hdr">SYSTEM TOPOLOGY  //  ACTIVE DOMAINS</text>
+  <text x="1170" y="30" text-anchor="end" class="hdr">3 NODES  //  PRODUCTION + HOMELAB</text>
+
+  <!-- Animated Bus Lines -->
+  <line x1="205" y1="44" x2="995" y2="44" stroke="#1e3a5f" stroke-width="2"/>
+  <line class="bus-flow" x1="205" y1="44" x2="995" y2="44" stroke="#22d3ee" stroke-width="2"/>
+  <line x1="205" y1="44" x2="205" y2="62" stroke="#22d3ee" stroke-width="2"/>
+  <line x1="600" y1="44" x2="600" y2="62" stroke="#10b981" stroke-width="2"/>
+  <line x1="995" y1="44" x2="995" y2="62" stroke="#f59e0b" stroke-width="2"/>
+  <circle cx="205" cy="44" r="4" fill="#22d3ee"/>
+  <circle cx="600" cy="44" r="4" fill="#10b981"/>
+  <circle cx="995" cy="44" r="4" fill="#f59e0b"/>
+
+  <!-- NODE 01: AI AGENT HARNESSES -->
+  <rect x="28" y="62" width="354" height="184" rx="10" fill="#0c1422" stroke="#1e2d44" stroke-width="1.2"/>
+  <rect x="28" y="62" width="354" height="4" rx="2" fill="#22d3ee"/>
+  <text x="46" y="88" class="node-id" fill="#22d3ee">NODE 01 // AGENT TOOLING</text>
+  <text x="46" y="109" class="node-title">AI Agent Harnesses</text>
+  <line x1="46" y1="120" x2="364" y2="120" stroke="#1e2d44" stroke-width="1"/>
+
+  <text x="46" y="142" class="item-name">remote-cli-harness</text>
+  <text x="364" y="142" text-anchor="end" class="tag">Go / tmux / TOTP</text>
+  <text x="46" y="158" class="item-desc">Control local CLI coding agents over Telegram</text>
+
+  <text x="46" y="182" class="item-name">agent-usage-bar</text>
+  <text x="364" y="182" text-anchor="end" class="tag">Swift / macOS</text>
+  <text x="46" y="198" class="item-desc">Native menu bar monitor for Claude &amp; Z.AI quotas</text>
+
+  <text x="46" y="222" class="item-name">zeroskim · claude-swap · no-ai-coauthor</text>
+  <text x="46" y="236" class="tag">Python / Shell / Git hooks</text>
+
+  <!-- NODE 02: INFRA & HOMELAB -->
+  <rect x="423" y="62" width="354" height="184" rx="10" fill="#0c1422" stroke="#1e2d44" stroke-width="1.2"/>
+  <rect x="423" y="62" width="354" height="4" rx="2" fill="#10b981"/>
+  <text x="441" y="88" class="node-id" fill="#10b981">NODE 02 // INFRASTRUCTURE</text>
+  <text x="441" y="109" class="node-title">Homelab &amp; Cloud Ops</text>
+  <line x1="441" y1="120" x2="759" y2="120" stroke="#1e2d44" stroke-width="1"/>
+
+  <text x="441" y="142" class="item-name">home-k3s-first</text>
+  <text x="759" y="142" text-anchor="end" class="tag">k3s / Hybrid</text>
+  <text x="441" y="158" class="item-desc">Home k3s primary runner with checked cloud fallback</text>
+
+  <text x="441" y="182" class="item-name">aws-lab-terraform</text>
+  <text x="759" y="182" text-anchor="end" class="tag">HCL / AWS</text>
+  <text x="441" y="198" class="item-desc">Modular Terraform lab environments for AWS SAA</text>
+
+  <text x="441" y="222" class="item-name">sunshine-headless-vram · toss · ResSwap</text>
+  <text x="441" y="236" class="tag">NVIDIA NVENC / Linux / SSH</text>
+
+  <!-- NODE 03: REAL-WORLD AUTOMATION -->
+  <rect x="818" y="62" width="354" height="184" rx="10" fill="#0c1422" stroke="#1e2d44" stroke-width="1.2"/>
+  <rect x="818" y="62" width="354" height="4" rx="2" fill="#f59e0b"/>
+  <text x="836" y="88" class="node-id" fill="#f59e0b">NODE 03 // SYSTEMS &amp; WEB</text>
+  <text x="836" y="109" class="node-title">Automation &amp; Edge Web</text>
+  <line x1="836" y1="120" x2="1154" y2="120" stroke="#1e2d44" stroke-width="1"/>
+
+  <text x="836" y="142" class="item-name">plam</text>
+  <text x="1154" y="142" text-anchor="end" class="tag">Python / Hybrid LLM</text>
+  <text x="836" y="158" class="item-desc">Voice-to-ops assistant: Calendar, Notion, LINE, YT</text>
+
+  <text x="836" y="182" class="item-name">notion-task · weather</text>
+  <text x="1154" y="182" text-anchor="end" class="tag">PARA / Telemetry</text>
+  <text x="836" y="198" class="item-desc">Second Brain planner &amp; Sai Mai flood forecast board</text>
+
+  <text x="836" y="222" class="item-name">chunnylab.com</text>
+  <text x="836" y="236" class="tag">Astro / Cloudflare Workers / D1 / R2</text>
+</svg>

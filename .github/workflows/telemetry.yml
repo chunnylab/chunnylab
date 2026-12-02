@@ -1,0 +1,68 @@
+name: Telemetry & Snake
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-telemetry
+  cancel-in-progress: true
+
+jobs:
+  update-hud:
+    name: Refresh Telemetry HUD SVGs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate HUD SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_hud.py
+
+      - name: Commit updated HUD assets
+        run: |
+          if git diff --quiet assets/; then
+            echo "No HUD changes to commit."
+            exit 0
+          fi
+          git config user.name "chunnylab-telemetry[bot]"
+          git config user.email "220607386+chunnylab@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore(hud): refresh live telemetry SVGs"
+          git push
+
+  generate-snake:
+    name: Generate Contribution Snake
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate dark and light snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: chunnylab
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#0284c7
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#0d1520,#0e4429,#006d32,#10b981,#22d3ee
+
+      - name: Publish snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

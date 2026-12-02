@@ -118,7 +118,7 @@
   <!-- 3 KPI Cards -->
   <rect x="736" y="82" width="130" height="82" rx="8" fill="#09101b" stroke="#1e2d44" stroke-width="1"/>
   <text x="750" y="104" class="kpi-label">CONTRIB (1Y)</text>
-  <text x="750" y="140" class="kpi-val">221</text>
+  <text x="750" y="140" class="kpi-val">220</text>
   <rect x="750" y="150" width="36" height="3" rx="1.5" fill="#22d3ee"/>
 
   <rect x="878" y="82" width="130" height="82" rx="8" fill="#09101b" stroke="#1e2d44" stroke-width="1"/>
@@ -128,17 +128,17 @@
 
   <rect x="1020" y="82" width="130" height="82" rx="8" fill="#09101b" stroke="#1e2d44" stroke-width="1"/>
   <text x="1034" y="104" class="kpi-label">COMMITS (1Y)</text>
-  <text x="1034" y="140" class="kpi-val">198</text>
+  <text x="1034" y="140" class="kpi-val">197</text>
   <rect x="1034" y="150" width="36" height="3" rx="1.5" fill="#f59e0b"/>
 
   <!-- Language Mix -->
   <text x="736" y="214" class="section-tag">PUBLIC CODE MIX</text>
   <rect x="736.0" y="228" width="414.0" height="10" rx="3" fill="#152236"/>
-  <rect x="736.0" y="228" width="240.8" height="10" rx="2" fill="#3572A5"/><rect x="978.8" y="228" width="97.7" height="10" rx="2" fill="#89e051"/><rect x="1078.4" y="228" width="29.8" height="10" rx="2" fill="#00ADD8"/><rect x="1110.3" y="228" width="29.8" height="10" rx="2" fill="#f1e05a"/><rect x="1142.1" y="228" width="5.9" height="10" rx="2" fill="#F05138"/>
-  <circle cx="740" cy="252" r="3.5" fill="#3572A5"/><text x="749" y="256" class="legend-name">Python</text><text x="862" y="256" text-anchor="end" class="legend-pct">58.7%</text><circle cx="880" cy="252" r="3.5" fill="#89e051"/><text x="889" y="256" class="legend-name">Shell</text><text x="1002" y="256" text-anchor="end" class="legend-pct">24.1%</text><circle cx="1020" cy="252" r="3.5" fill="#00ADD8"/><text x="1029" y="256" class="legend-name">Go</text><text x="1142" y="256" text-anchor="end" class="legend-pct">7.7%</text><circle cx="740" cy="272" r="3.5" fill="#f1e05a"/><text x="749" y="276" class="legend-name">JavaScript</text><text x="862" y="276" text-anchor="end" class="legend-pct">7.7%</text><circle cx="880" cy="272" r="3.5" fill="#F05138"/><text x="889" y="276" class="legend-name">Swift</text><text x="1002" y="276" text-anchor="end" class="legend-pct">1.9%</text>
+  <rect x="736.0" y="228" width="242.5" height="10" rx="2" fill="#3572A5"/><rect x="980.5" y="228" width="96.6" height="10" rx="2" fill="#89e051"/><rect x="1079.1" y="228" width="29.9" height="10" rx="2" fill="#00ADD8"/><rect x="1111.0" y="228" width="29.5" height="10" rx="2" fill="#f1e05a"/><rect x="1142.5" y="228" width="5.5" height="10" rx="2" fill="#F05138"/>
+  <circle cx="740" cy="252" r="3.5" fill="#3572A5"/><text x="749" y="256" class="legend-name">Python</text><text x="862" y="256" text-anchor="end" class="legend-pct">59.0%</text><circle cx="880" cy="252" r="3.5" fill="#89e051"/><text x="889" y="256" class="legend-name">Shell</text><text x="1002" y="256" text-anchor="end" class="legend-pct">23.8%</text><circle cx="1020" cy="252" r="3.5" fill="#00ADD8"/><text x="1029" y="256" class="legend-name">Go</text><text x="1142" y="256" text-anchor="end" class="legend-pct">7.7%</text><circle cx="740" cy="272" r="3.5" fill="#f1e05a"/><text x="749" y="276" class="legend-name">JavaScript</text><text x="862" y="276" text-anchor="end" class="legend-pct">7.6%</text><circle cx="880" cy="272" r="3.5" fill="#F05138"/><text x="889" y="276" class="legend-name">Swift</text><text x="1002" y="276" text-anchor="end" class="legend-pct">1.8%</text>
 
   <!-- Telemetry Footer -->
   <line x1="736" y1="286" x2="1150" y2="286" stroke="#1e2d44" stroke-width="1"/>
-  <text x="736" y="298" class="footer">SYNC 2026-12-03 00:06 ICT</text>
+  <text x="736" y="298" class="footer">SYNC 2026-12-03 00:07 ICT</text>
   <text x="1150" y="298" text-anchor="end" class="footer">AUTO-BUILD: GITHUB ACTIONS</text>
 </svg>

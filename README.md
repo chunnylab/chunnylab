@@ -1,53 +1,79 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hud-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hud-banner-light.svg" />
-    <img alt="chunnylab Terminal Telemetry HUD" src="./assets/hud-banner-dark.svg" width="100%" />
-  </picture>
+  <a href="https://chunnylab.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Chunnylab: chunnylab.com" src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://chunnylab.com"><img src="https://img.shields.io/badge/WEB-chunnylab.com-060a10?style=for-the-badge&logo=cloudflare&logoColor=22d3ee&labelColor=0c1422" alt="chunnylab.com" /></a>
-  <a href="https://github.com/chunnylab?tab=repositories"><img src="https://img.shields.io/badge/FOCUS-Infra%20%26%26%20AI%20Tools-060a10?style=for-the-badge&logo=gnubash&logoColor=10b981&labelColor=0c1422" alt="Infra and AI Tools" /></a>
-  <a href="https://github.com/chunnylab/home-k3s-first"><img src="https://img.shields.io/badge/CLUSTER-Home%20k3s%20First-060a10?style=for-the-badge&logo=kubernetes&logoColor=38bdf8&labelColor=0c1422" alt="Home k3s First" /></a>
-  <a href="https://github.com/chunnylab/remote-cli-harness"><img src="https://img.shields.io/badge/AGENTS-tmux%20%2B%20Telegram-060a10?style=for-the-badge&logo=go&logoColor=f59e0b&labelColor=0c1422" alt="Remote CLI Harness" /></a>
-</p>
+## Live on [chunnylab.com](https://chunnylab.com/)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chunnylab.com/products/a440-guard/">
+        <img src="./assets/site/a440-guard.webp" alt="A440 Guard comparing Cost Guardrail ($162) vs A440 Guard ($1.35 in 6 hours)" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://chunnylab.com/products/a440-guard/">A440 Guard</a></strong>
+      <br />
+      Catch forgotten AWS resources before the bill compounds. Scans 40+ billable resource types every 3 hours, reads daily CUR 2.0, and runs <code>/labsweep</code> from Telegram or Slack via a read-only role.
+      <br /><br />
+      <a href="https://chunnylab.com/products/a440-guard/"><strong>Request early access &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://chunnylab.com/docs/chunnylab/a440-guard-guide/">Read the guide</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://chunnylab.com/learn/aws-saa/">
+        <img src="./assets/site/aws-labs.webp" alt="AWS Cloud Console Labs architecture index" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://chunnylab.com/learn/aws-saa/">AWS Cloud Console Labs</a></strong>
+      <br />
+      Console-only labs for the AWS Solutions Architect Associate exam: 24 architectures and 84 written labs with step-by-step architecture diagrams.
+      <br /><br />
+      <a href="https://chunnylab.com/learn/aws-saa/"><strong>Open the labs &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://chunnylab.com/learn/">About the labs</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chunnylab.com/cloud/console/">
+        <img src="./assets/site/cloud-compute.webp" alt="Chunnylab Cloud Compute (C3s)" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://chunnylab.com/cloud/console/">Chunnylab Cloud Compute (C3s)</a></strong>
+      <br />
+      Real Linux machines on AWS in Bangkok that open in your browser. Start free with 15 minutes a day, or add time packs for faster machines and persistent files.
+      <br /><br />
+      <a href="https://chunnylab.com/cloud/console/"><strong>Open the console &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://chunnylab.com/products/">Prices and specs</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://chunnylab.com/play/mewander/">
+        <img src="./assets/site/mewander.webp" alt="Mewander focus timer" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://chunnylab.com/play/mewander/">Mewander</a></strong>
+      <br />
+      Focus timer where a pixel cat walks further the longer you work or practice music. Pick 15 minutes to 4 hours, collect stamps, and earn Paws Coins.
+      <br /><br />
+      <a href="https://chunnylab.com/play/mewander/"><strong>Start Mewander &rarr;</strong></a> &nbsp;·&nbsp; <a href="https://chunnylab.com/play/indy-cat/">Play Indy Cat</a>
+    </td>
+  </tr>
+</table>
+
+**More in the lab:** [Indy Cat](https://chunnylab.com/play/indy-cat/) (playable 8-bit game + original music) · [Hangyao Chatbot](https://chunnylab.com/app/chat/) (self-hosted LLM Q&A) · [8-bit Cat Wallpapers](https://chunnylab.com/wallpapers/) · [Web Metronome](https://chunnylab.com/metronome/) · [Docs](https://chunnylab.com/docs/)
 
 ---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/systems-light.svg" />
-    <img alt="chunnylab System Topology" src="./assets/systems-dark.svg" width="100%" />
-  </picture>
-</p>
+## Open Source
 
-### Featured Systems
-
-| Repository | Stack | Role |
+| Repository | Stack | What it does |
 | :--- | :--- | :--- |
-| [**remote-cli-harness**](https://github.com/chunnylab/remote-cli-harness) | `Go` `tmux` `TOTP` | Monitor and drive local CLI coding agent harnesses in tmux from Telegram with TOTP MFA for raw shells. |
-| [**agent-usage-bar**](https://github.com/chunnylab/agent-usage-bar) | `Swift` `macOS` | Native menu bar strip tracking Claude, Claude Weekly, and Z.AI coding quotas in real time. |
-| [**zeroskim**](https://github.com/chunnylab/zeroskim) | `Python` `LLM` | Zero-tolerance enforcement that stops AI agents from skimming skill files instead of reading them in full. |
-| [**no-ai-coauthor**](https://github.com/chunnylab/no-ai-coauthor) | `Shell` `Git` | Global Git hooks that block `Co-authored-by` trailers and AI author emails across every repo. |
-| [**home-k3s-first**](https://github.com/chunnylab/home-k3s-first) | `k3s` `Kubernetes` | Single-node home k3s cluster as primary runner with dispatch-time routing and checked cloud fallback. |
-| [**aws-lab-terraform**](https://github.com/chunnylab/aws-lab-terraform) | `Terraform` `AWS` | Modular Terraform bases for hands-on AWS Solutions Architect Associate labs. |
-| [**sunshine-headless-vram-no-dummy**](https://github.com/chunnylab/sunshine-headless-vram-no-dummy) | `Linux` `NVIDIA` | Headless Sunshine/Moonlight host using virtual VRAM displays and full NVENC with no dummy HDMI plug. |
-| [**plam**](https://github.com/chunnylab/plam) | `Python` `Hybrid LLM` | Voice-to-ops secretary for a teaching studio: Google Calendar, Notion, LINE parent notes, and YouTube upload. |
-
----
-
-### Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chunnylab/chunnylab/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chunnylab/chunnylab/output/github-contribution-grid-snake.svg" />
-    <img alt="chunnylab contribution snake" src="https://raw.githubusercontent.com/chunnylab/chunnylab/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Telemetry HUD and contribution graph refresh automatically every 6 hours via <a href="./.github/workflows/telemetry.yml">GitHub Actions</a>.</sub>
-</p>
+| [**remote-cli-harness**](https://github.com/chunnylab/remote-cli-harness) | Go, tmux, TOTP | Drive local CLI coding agent harnesses in tmux from Telegram, with TOTP MFA for plain shells. |
+| [**agent-usage-bar**](https://github.com/chunnylab/agent-usage-bar) | Swift, macOS | Native menu bar monitor for Claude, Claude Weekly, and Z.AI coding quotas. |
+| [**zeroskim**](https://github.com/chunnylab/zeroskim) | Python | Zero-tolerance enforcement that stops AI agents from skimming skill files. |
+| [**no-ai-coauthor**](https://github.com/chunnylab/no-ai-coauthor) | Shell, Git | Global Git hooks that block `Co-authored-by` trailers and AI author emails across every repo. |
+| [**home-k3s-first**](https://github.com/chunnylab/home-k3s-first) | k3s, Kubernetes | Single-node home k3s cluster as primary runner with checked cloud fallback and flip alerts. |
+| [**aws-lab-terraform**](https://github.com/chunnylab/aws-lab-terraform) | Terraform, AWS | One directory per AWS SAA lab: apply the base infra and start the lesson. |
+| [**sunshine-headless-vram-no-dummy**](https://github.com/chunnylab/sunshine-headless-vram-no-dummy) | Linux, NVIDIA | Headless Sunshine/Moonlight host using virtual VRAM displays and NVENC with no dummy HDMI plug. |
+| [**plam**](https://github.com/chunnylab/plam) | Python, Hybrid LLM | Voice-to-ops secretary for a teaching studio: Google Calendar, Notion, LINE parent notes, and YouTube upload. |
